@@ -939,9 +939,34 @@ label.show()
 
 setCurrent()
 
-gStyle.triggered.connect(onMenu)
-gOrbit.triggered.connect(onOrbit)
-aCompact.triggered.connect(onCompact)
-aTooltip.triggered.connect(onTooltip)
-menuOrbit.aboutToShow.connect(onOrbitShow)
+
+class _Slots(QtCore.QObject):
+    @QtCore.Slot(QtGui.QAction)
+    def onMenu(self, action):
+        onMenu(action)
+
+    @QtCore.Slot(QtGui.QAction)
+    def onOrbit(self, _action):
+        onOrbit()
+
+    @QtCore.Slot()
+    def onCompact(self):
+        onCompact()
+
+    @QtCore.Slot()
+    def onTooltip(self):
+        onTooltip()
+
+    @QtCore.Slot()
+    def onOrbitShow(self):
+        onOrbitShow()
+
+
+_slots = _Slots(indicator)
+
+gStyle.triggered.connect(_slots.onMenu)
+gOrbit.triggered.connect(_slots.onOrbit)
+aCompact.triggered.connect(_slots.onCompact)
+aTooltip.triggered.connect(_slots.onTooltip)
+menuOrbit.aboutToShow.connect(_slots.onOrbitShow)
 menu.aboutToHide.connect(indicator.clearFocus)
