@@ -23,11 +23,11 @@
 p = FreeCAD.ParamGet("User parameter:Tux")
 
 
-# Navigation indicator
-if p.GetGroup("NavigationIndicator").GetBool("Enabled", 1):
-    import NavigationIndicatorGui
-else:
-    pass
+# Navigation indicator (disabled: replaced by C++ NavigationIndicator in src/Gui/)
+# if p.GetGroup("NavigationIndicator").GetBool("Enabled", 1):
+#     import NavigationIndicatorGui
+# else:
+#     pass
 
 
 # Persistent toolbars

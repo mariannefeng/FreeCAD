@@ -325,6 +325,31 @@
         <file>zoom-in.svg</file>
         <file>zoom-out.svg</file>
         <file>zoom-selection.svg</file>
+        <file>NavigationBlender_dark.svg</file>
+        <file>NavigationBlender_light.svg</file>
+        <file>NavigationCAD_dark.svg</file>
+        <file>NavigationCAD_light.svg</file>
+        <file>NavigationGesture_dark.svg</file>
+        <file>NavigationGesture_light.svg</file>
+        <file>NavigationMayaGesture_dark.svg</file>
+        <file>NavigationMayaGesture_light.svg</file>
+        <file>NavigationOpenCascade_dark.svg</file>
+        <file>NavigationOpenCascade_light.svg</file>
+        <file>NavigationOpenInventor_dark.svg</file>
+        <file>NavigationOpenInventor_light.svg</file>
+        <file>NavigationOpenSCAD_dark.svg</file>
+        <file>NavigationOpenSCAD_light.svg</file>
+        <file>NavigationRevit_dark.svg</file>
+        <file>NavigationRevit_light.svg</file>
+        <file>NavigationSiemensNX_dark.svg</file>
+        <file>NavigationSiemensNX_light.svg</file>
+        <file>NavigationSolidWorks_dark.svg</file>
+        <file>NavigationSolidWorks_light.svg</file>
+        <file>NavigationTinkerCAD_dark.svg</file>
+        <file>NavigationTinkerCAD_light.svg</file>
+        <file>NavigationTouchpad_dark.svg</file>
+        <file>NavigationTouchpad_light.svg</file>
+        <file>NavigationUndefined.svg</file>
     </qresource>
     <qresource prefix="/icons/FreeCAD-default">
         <file>index.theme</file>

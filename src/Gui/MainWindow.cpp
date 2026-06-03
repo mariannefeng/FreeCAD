@@ -96,6 +96,7 @@
 #include "DownloadManager.h"
 #include "FileDialog.h"
 #include "InputHintWidget.h"
+#include "NavigationIndicator.h"
 #include "MenuManager.h"
 #include "ModuleIO.h"
 #include "NotificationArea.h"
@@ -428,6 +429,9 @@ MainWindow::MainWindow(QWidget* parent, Qt::WindowFlags f)
     QProgressBar* progressBar = Gui::SequencerBar::instance()->getProgressBar(statusBar());
     statusBar()->addPermanentWidget(progressBar, 0);
     statusBar()->addPermanentWidget(d->sizeLabel, 0);
+
+    auto* navIndicator = new NavigationIndicator(statusBar());
+    statusBar()->addPermanentWidget(navIndicator, 0);
 
     // Toggle bottom panels button. Must be added after progressBar and sizeLabel so it appears as
     // the rightmost permanent widget.
